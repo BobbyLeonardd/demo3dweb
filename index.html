@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURUM ESTATE — Hunian Premium Tegal</title>
+<meta name="description" content="Demo website properti premium dengan tampilan 3D interaktif. Contoh etalase digital oleh BobbyCompany.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#"><span class="brand-mark">A</span><span>AURUM<em>ESTATE</em></span></a>
+  <nav class="nav-links">
+    <a href="#properti">Properti</a><a href="#keunggulan">Keunggulan</a><a href="#fitur">Fitur</a><a href="#testimoni">Testimoni</a>
+  </nav>
+  <a class="btn btn-gold btn-sm" href="https://wa.me/6282325796899?text=Halo%2C%20saya%20mau%20tanya%20properti%20demo%20Aurum%20Estate" target="_blank" rel="noopener">Hubungi Kami</a>
+</header>
+
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-copy reveal">
+    <p class="eyebrow">Hunian Premium · Tegal &amp; Sekitarnya</p>
+    <h1>Rumah impian,<br><span class="gold">tampil semewah</span><br>aslinya.</h1>
+    <p class="lead">Jelajahi hunian pilihan dengan tampilan 3D interaktif. Putar, dekati, dan rasakan ruangnya sebelum datang langsung.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#properti">Lihat Properti</a>
+      <a class="btn btn-ghost" href="https://wa.me/6282325796899?text=Halo%2C%20saya%20mau%20jadwal%20survei%20properti" target="_blank" rel="noopener">Jadwal Survei</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>120+</strong><span>Unit terjual</span></div>
+      <div><strong>15</strong><span>Lokasi pilihan</span></div>
+      <div><strong>4,9</strong><span>Rating pembeli</span></div>
+    </div>
+  </div>
+  <div class="hero-stage">
+    <canvas id="scene" aria-label="Model rumah 3D interaktif"></canvas>
+    <div class="float-card fc-price"><span>Mulai dari</span><strong>Rp 850 jt</strong><small>DP ringan, cicilan fleksibel</small></div>
+    <div class="float-card fc-pin"><span class="pin-dot"></span><div><strong>Slawi, Kab. Tegal</strong><small>5 menit ke pusat kota</small></div></div>
+    <div class="float-card fc-badge"><strong>SHM</strong><small>Sertifikat aman</small></div>
+    <p class="stage-hint">Geser untuk memutar · cubit untuk zoom</p>
+    <p class="stage-fallback" hidden>Perangkat Anda belum mendukung tampilan 3D. Hubungi kami untuk katalog lengkap.</p>
+  </div>
+</section>
+
+<section id="properti" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">Koleksi Pilihan</p>
+    <h2>Properti unggulan</h2>
+    <p>Contoh daftar hunian. Harga dan ketersediaan dapat berubah, konfirmasi langsung ke kami.</p>
+  </div>
+  <div class="cards">
+    <article class="card reveal" data-tilt>
+      <div class="card-visual v1"><span class="card-tag">Terlaris</span><span class="card-house">⌂</span></div>
+      <div class="card-body">
+        <h3>Aurum Residence Slawi</h3>
+        <p class="loc">Slawi, Kab. Tegal</p>
+        <p class="price">Rp 850 jt</p>
+        <ul class="spec"><li>3 Kamar</li><li>2 Kamar mandi</li><li>LT 120 m²</li><li>LB 90 m²</li></ul>
+        <a class="btn btn-ghost btn-block" href="https://wa.me/6282325796899?text=Halo%2C%20saya%20tertarik%20Aurum%20Residence%20Slawi" target="_blank" rel="noopener">Tanya Unit Ini</a>
+      </div>
+    </article>
+    <article class="card reveal" data-tilt>
+      <div class="card-visual v2"><span class="card-tag">Baru</span><span class="card-house">⌂</span></div>
+      <div class="card-body">
+        <h3>Golden Park Talang</h3>
+        <p class="loc">Talang, Kab. Tegal</p>
+        <p class="price">Rp 620 jt</p>
+        <ul class="spec"><li>2 Kamar</li><li>1 Kamar mandi</li><li>LT 90 m²</li><li>LB 60 m²</li></ul>
+        <a class="btn btn-ghost btn-block" href="https://wa.me/6282325796899?text=Halo%2C%20saya%20tertarik%20Golden%20Park%20Talang" target="_blank" rel="noopener">Tanya Unit Ini</a>
+      </div>
+    </article>
+    <article class="card reveal" data-tilt>
+      <div class="card-visual v3"><span class="card-tag">Premium</span><span class="card-house">⌂</span></div>
+      <div class="card-body">
+        <h3>The Sultan House Tegal</h3>
+        <p class="loc">Tegal Timur, Kota Tegal</p>
+        <p class="price">Rp 1,45 M</p>
+        <ul class="spec"><li>4 Kamar</li><li>3 Kamar mandi</li><li>LT 200 m²</li><li>LB 160 m²</li></ul>
+        <a class="btn btn-ghost btn-block" href="https://wa.me/6282325796899?text=Halo%2C%20saya%20tertarik%20The%20Sultan%20House%20Tegal" target="_blank" rel="noopener">Tanya Unit Ini</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="keunggulan" class="section alt">
+  <div class="section-head reveal">
+    <p class="eyebrow">Kenapa Aurum</p>
+    <h2>Dibangun untuk dipercaya</h2>
+  </div>
+  <div class="features">
+    <div class="feature reveal"><span class="f-icon">◆</span><h3>Legalitas jelas</h3><p>Sertifikat SHM dan IMB lengkap, siap dicek sebelum akad.</p></div>
+    <div class="feature reveal"><span class="f-icon">◆</span><h3>Lokasi strategis</h3><p>Dekat sekolah, pasar, rumah sakit, dan akses jalan utama.</p></div>
+    <div class="feature reveal"><span class="f-icon">◆</span><h3>Bisa KPR</h3><p>Dibantu proses KPR sampai akad, DP dan cicilan dibicarakan terbuka.</p></div>
+    <div class="feature reveal"><span class="f-icon">◆</span><h3>Garansi bangunan</h3><p>Garansi struktur dan kebocoran, ada tim yang siap datang.</p></div>
+  </div>
+</section>
+
+<section id="fitur" class="section">
+  <div class="split">
+    <div class="reveal">
+      <p class="eyebrow">Pengalaman Digital</p>
+      <h2>Lihat rumahnya,<br>tanpa harus datang dulu</h2>
+      <p class="lead">Website seperti ini membuat calon pembeli yakin lebih cepat: model 3D bisa diputar, harga transparan, dan tombol WhatsApp selalu siap.</p>
+      <ul class="checklist">
+        <li>Model 3D interaktif, ringan di HP</li>
+        <li>Katalog unit dengan harga dan spesifikasi</li>
+        <li>Klik langsung chat WhatsApp, tanpa ribet</li>
+        <li>Tampil premium di semua ukuran layar</li>
+      </ul>
+    </div>
+    <div class="showcase reveal" data-tilt>
+      <div class="showcase-inner">
+        <span class="card-house big">⌂</span>
+        <h3>Tur 3D Interaktif</h3>
+        <p>Putar model di bagian atas halaman ini. Begitulah calon pembeli melihat properti Anda.</p>
+        <a class="btn btn-gold" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Coba Lagi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimoni" class="section alt">
+  <div class="section-head reveal">
+    <p class="eyebrow">Kata Mereka</p>
+    <h2>Contoh testimoni</h2>
+    <p>Bagian ini contoh tampilan. Isi dengan testimoni pembeli asli Anda.</p>
+  </div>
+  <div class="quotes">
+    <blockquote class="quote reveal"><p>“Prosesnya jelas dari awal, harga tidak berubah di tengah jalan. Rumahnya sesuai gambar.”</p><footer>— Contoh pembeli, Slawi</footer></blockquote>
+    <blockquote class="quote reveal"><p>“Dibantu KPR sampai akad. Timnya fast respons di WhatsApp.”</p><footer>— Contoh pembeli, Talang</footer></blockquote>
+    <blockquote class="quote reveal"><p>“Lihat model 3D-nya dulu di HP, pas survei ternyata sama persis.”</p><footer>— Contoh pembeli, Kota Tegal</footer></blockquote>
+  </div>
+</section>
+
+<section class="cta reveal">
+  <h2>Punya properti yang mau dijual<br><span class="gold">semewah ini?</span></h2>
+  <p>Website etalase 3D seperti ini bisa dibuat untuk bisnis Anda. Diskusi dulu, harga menyesuaikan kebutuhan.</p>
+  <a class="btn btn-gold btn-lg" href="https://wa.me/6282325796899?text=Halo%20BobbyCompany%2C%20saya%20mau%20website%20properti%203D%20seperti%20demo%20Aurum%20Estate" target="_blank" rel="noopener">Chat WhatsApp Sekarang</a>
+</section>
+
+<footer class="footer">
+  <p><strong>AURUM ESTATE</strong> — website demo properti. Data unit, harga, dan testimoni adalah contoh.</p>
+  <p>Dibuat oleh <a href="https://izzul-dev.pages.dev" target="_blank" rel="noopener">BobbyCompany</a> · Model rumah 3D: Quaternius via Poly Pizza, lisensi CC0.</p>
+</footer>
+
+<script src="js/three.min.js"></script>
+<script src="js/GLTFLoader.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
